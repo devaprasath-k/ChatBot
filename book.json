@@ -1,0 +1,443 @@
+{
+    "Book": [
+{
+    "horror": [
+      {
+        "title": "The Shining",
+        "author": "Stephen King",
+        "pages": 447,
+        "year": 1977,
+        "link": "https://en.wikipedia.org/wiki/The_Shining_(novel)",
+        "genre": "Horror"
+      },
+      {
+        "title": "Dracula",
+        "author": "Bram Stoker",
+        "pages": 488,
+        "year": 1897,
+        "link": "https://en.wikipedia.org/wiki/Dracula",
+        "genre": "Horror"
+      },
+      {
+        "title": "It",
+        "author": "Stephen King",
+        "pages": 1153,
+        "year": 1986,
+        "link": "https://en.wikipedia.org/wiki/It_(novel)",
+        "genre": "Horror"
+      },
+      {
+        "title": "Frankenstein",
+        "author": "Mary Shelley",
+        "pages": 280,
+        "year": 1818,
+        "link": "https://en.wikipedia.org/wiki/Frankenstein",
+        "genre": "Horror"
+      },
+      {
+        "title": "The Haunting of Hill House",
+        "author": "Shirley Jackson",
+        "pages": 182,
+        "year": 1959,
+        "link": "https://en.wikipedia.org/wiki/The_Haunting_of_Hill_House",
+        "genre": "Horror"
+      }
+    ],
+    "comedy": [
+      {
+        "title": "Good Omens",
+        "author": "Neil Gaiman, Terry Pratchett",
+        "pages": 432,
+        "year": 1990,
+        "link": "https://en.wikipedia.org/wiki/Good_Omens",
+        "genre": "Comedy"
+      },
+      {
+        "title": "Bridget Jones's Diary",
+        "author": "Helen Fielding",
+        "pages": 288,
+        "year": 1996,
+        "link": "https://en.wikipedia.org/wiki/Bridget_Jones%27s_Diary",
+        "genre": "Comedy"
+      },
+      {
+        "title": "The Hitchhiker's Guide to the Galaxy",
+        "author": "Douglas Adams",
+        "pages": 193,
+        "year": 1979,
+        "link": "https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy",
+        "genre": "Comedy"
+      },
+      {
+        "title": "Bossypants",
+        "author": "Tina Fey",
+        "pages": 277,
+        "year": 2011,
+        "link": "https://en.wikipedia.org/wiki/Bossypants",
+        "genre": "Comedy"
+      },
+      {
+        "title": "The Importance of Being Earnest",
+        "author": "Oscar Wilde",
+        "pages": 76,
+        "year": 1895,
+        "link": "https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest",
+        "genre": "Comedy"
+      }
+    ],
+    "fiction": [
+      {
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "pages": 336,
+        "year": 1960,
+        "link": "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird",
+        "genre": "Fiction"
+      },
+      {
+        "title": "1984",
+        "author": "George Orwell",
+        "pages": 328,
+        "year": 1949,
+        "link": "https://en.wikipedia.org/wiki/1984",
+        "genre": "Fiction"
+      },
+      {
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "pages": 180,
+        "year": 1925,
+        "link": "https://en.wikipedia.org/wiki/The_Great_Gatsby",
+        "genre": "Fiction"
+      },
+      {
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "pages": 279,
+        "year": 1813,
+        "link": "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
+        "genre": "Fiction"
+      },
+      {
+        "title": "The Catcher in the Rye",
+        "author": "J.D. Salinger",
+        "pages": 277,
+        "year": 1951,
+        "link": "https://en.wikipedia.org/wiki/The_Catcher_in_the_Rye",
+        "genre": "Fiction"
+      }
+    ],
+    "historical":[
+      {
+        "title": "Ponniyin Selvan",
+        "author": "Kalki Krishnamurthy",
+        "country": "India",
+        "language": "Tamil",
+        "link": "https://en.wikipedia.org/wiki/Ponniyin_Selvan",
+        "pages": 2400,
+        "year": 1950
+      },
+      {
+        "title": "Sivagamiyin Sapatham",
+        "author": "Kalki Krishnamurthy",
+        "country": "India",
+        "language": "Tamil",
+        "link": "https://en.wikipedia.org/wiki/Sivagamiyin_Sapatham",
+        "pages": 1800,
+        "year": 1946
+      },
+      {
+        "title": "Parthiban Kanavu",
+        "author": "Kalki Krishnamurthy",
+        "country": "India",
+        "language": "Tamil",
+        "link": "https://en.wikipedia.org/wiki/Parthiban_Kanavu",
+        "pages": 1200,
+        "year": 1942
+      },
+      {
+        "title": "Silapathikaram",
+        "author": "Ilango Adigal",
+        "country": "India",
+        "language": "Tamil",
+        "link": "https://en.wikipedia.org/wiki/Silappatikaram",
+        "pages": 300,
+        "year": 1000
+      },
+      {
+        "title": "Manimekalai",
+        "author": "Seethalai Saathanaar",
+        "country": "India",
+        "language": "Tamil",
+        "link": "https://en.wikipedia.org/wiki/Manimekalai",
+        "pages": 600,
+        "year": 1500
+      }
+    ],
+    "fantasy": [
+      {
+        "title": "The Hobbit",
+        "author": "J.R.R. Tolkien",
+        "pages": 310,
+        "year": 1937,
+        "link": "https://en.wikipedia.org/wiki/The_Hobbit",
+        "genre": "Fantasy"
+      },
+      {
+        "title": "Harry Potter ",
+        "author": "J.K. Rowling",
+        "pages": 309,
+        "year": 1997,
+        "link": "https://en.wikipedia.org/wiki/Harry_Potter",
+        "genre": "Fantasy"
+      },
+      {
+        "title": "The Name of the Wind",
+        "author": "Patrick Rothfuss",
+        "pages": 662,
+        "year": 2007,
+        "link": "https://en.wikipedia.org/wiki/The_Name_of_the_Wind",
+        "genre": "Fantasy"
+      },
+      {
+        "title": "Mistborn: The Final Empire",
+        "author": "Brandon Sanderson",
+        "pages": 541,
+        "year": 2006,
+        "link": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire",
+        "genre": "Fantasy"
+      },
+      {
+        "title": "A Game of Thrones",
+        "author": "George R.R. Martin",
+        "pages": 835,
+        "year": 1996,
+        "link": "https://en.wikipedia.org/wiki/A_Game_of_Thrones",
+        "genre": "Fantasy"
+      }
+    ],
+    "Romance":[
+      {
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "genre": "Romance",
+        "publication_year": 1813,
+        "link": "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+      },
+      {
+        "title": "Jane Eyre",
+        "author": "Charlotte Brontë",
+        "genre": "Romance",
+        "publication_year": 1847,
+        "link": "https://en.wikipedia.org/wiki/Jane_Eyre"
+      },
+      {
+        "title": "Wuthering Heights",
+        "author": "Emily Brontë",
+        "genre": " Romance",
+        "publication_year": 1847,
+        "link": "https://en.wikipedia.org/wiki/Wuthering_Heights"
+      },
+      {
+        "title": "The Notebook",
+        "author": "Nicholas Sparks",
+        "genre": "Romance",
+        "publication_year": 1996,
+        "link": "https://en.wikipedia.org/wiki/The_Notebook"
+      },
+      {
+        "title": "Romeo and Juliet",
+        "author": "William Shakespeare",
+        "genre": "Romance",
+        "publication_year": 1597,
+        "link": "https://en.wikipedia.org/wiki/Romeo_and_Juliet"
+      }
+    ],
+   "Mystory":[
+    {
+      "title": "The Maltese Falcon",
+      "author": "Dashiell Hammett",
+      "genre": "Mystery",
+      "publication_year": 1930,
+      "link": "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(novel)"
+    },
+    {
+      "title": "And Then There Were None",
+      "author": "Agatha Christie",
+      "genre": "Mystery",
+      "publication_year": 1939,
+      "link": "https://en.wikipedia.org/wiki/And_Then_There_Were_None"
+    },
+    {
+      "title": "The Girl with the Dragon Tattoo",
+      "author": "Stieg Larsson",
+      "genre": "Mystery",
+      "publication_year": 2005,
+      "link": "https://en.wikipedia.org/wiki/The_Girl_with_the_Dragon_Tattoo_(novel)"
+    },
+    {
+      "title": "Gone Girl",
+      "author": "Gillian Flynn",
+      "genre": "Mystery",
+      "publication_year": 2012,
+      "link": "https://en.wikipedia.org/wiki/Gone_Girl_(novel)"
+    },
+    {
+      "title": "The Da Vinci Code",
+      "author": "Dan Brown",
+      "genre": "Mystery",
+      "publication_year": 2003,
+      "link": "https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(novel)"
+    }
+  ],
+"Memoir":[
+  {
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "genre": "Memoir",
+    "publication_year": 1947,
+    "link": "https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl"
+  },
+  {
+    "title": "Angela's Ashes",
+    "author": "Frank McCourt",
+    "genre": "Memoir",
+    "publication_year": 1996,
+    "link": "https://en.wikipedia.org/wiki/Angela%27s_Ashes"
+  },
+  {
+    "title": "Educated",
+    "author": "Tara Westover",
+    "genre": "Memoir",
+    "publication_year": 2018,
+    "link": "https://en.wikipedia.org/wiki/Educated_(memoir)"
+  },
+  {
+    "title": "Becoming",
+    "author": "Michelle Obama",
+    "genre": "Memoir",
+    "publication_year": 2018,
+    "link": "https://en.wikipedia.org/wiki/Becoming_(book)"
+  },
+  {
+    "title": "Night",
+    "author": "Elie Wiesel",
+    "genre": "Memoir",
+    "publication_year": 1956,
+    "link": "https://en.wikipedia.org/wiki/Night_(book)"
+  }
+],
+"Short Story":[
+  {
+    "title": "Siddharpa Puttichali",
+    "author": "Sujatha",
+    "genre": "Short Story",
+    "publication_year": "1957",
+    "link": "https://en.wikipedia.org/wiki/Siddharpa_Puttichali"
+  },
+  {
+    "title": "Stories of Kanniyakumari",
+    "author": "Bharathidasan",
+    "genre": "Short Story",
+    "publication_year": "1945",
+    "link": "https://en.wikipedia.org/wiki/Stories_of_Kanniyakumari"
+  },
+  {
+    "title": "The Son Disappeared as Maniyan",
+    "author": "Sujatha",
+    "genre": "Short Story",
+    "publication_year": "1966",
+    "link": "https://en.wikipedia.org/wiki/The_Son_Disappeared_as_Maniyan"
+  },
+  {
+    "title": "Golden Little Stories",
+    "author": "Jayakanthan",
+    "genre": "Short Story",
+    "publication_year": "1984",
+    "link": "https://en.wikipedia.org/wiki/Golden_Little_Stories"
+  },
+  {
+    "title": "Unreachable Dreams",
+    "author": "Sujatha",
+    "genre": "Short Story",
+    "publication_year": "1971",
+    "link": "https://en.wikipedia.org/wiki/Unreachable_Dreams"
+  }
+],
+ "Biography":[
+  {
+    "title": "Steve Jobs",
+    "author": "Walter Isaacson",
+    "genre": "Biography",
+    "publication_year": 2011,
+    "link": "https://en.wikipedia.org/wiki/Steve_Jobs_(book)"
+  },
+  {
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "genre": "Biography",
+    "publication_year": 1947,
+    "link": "https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl"
+  },
+  {
+    "title": "Long Walk to Freedom",
+    "author": "Nelson Mandela",
+    "genre": "Autobiography",
+    "publication_year": 1994,
+    "link": "https://en.wikipedia.org/wiki/Long_Walk_to_Freedom"
+  },
+  {
+    "title": "The Autobiography of Malcolm X",
+    "author": "Malcolm X",
+    "genre": "Autobiography",
+    "publication_year": 1965,
+    "link": "https://en.wikipedia.org/wiki/The_Autobiography_of_Malcolm_X"
+  },
+  {
+    "title": "Unbroken: A World War II Story of Survival, Resilience, and Redemption",
+    "author": "Laura Hillenbrand",
+    "genre": "Biography",
+    "publication_year": 2010,
+    "link": "https://en.wikipedia.org/wiki/Unbroken_(book)"
+  }
+],
+"Spirituality":[
+  {
+    "title": "The Power of Now",
+    "author": "Eckhart Tolle",
+    "genre": "Spirituality",
+    "publication_year": 1997,
+    "link": "https://en.wikipedia.org/wiki/The_Power_of_Now"
+  },
+  {
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "genre": "Spirituality",
+    "publication_year": 1988,
+    "link": "https://en.wikipedia.org/wiki/The_Alchemist_(novel)"
+  },
+  {
+    "title": "Siddhartha",
+    "author": "Hermann Hesse",
+    "genre": "Spirituality",
+    "publication_year": 1922,
+    "link": "https://en.wikipedia.org/wiki/Siddhartha_(novel)"
+  },
+  {
+    "title": "A New Earth: Awakening to Your Life's Purpose",
+    "author": "Eckhart Tolle",
+    "genre": "Spirituality",
+    "publication_year": 2005,
+    "link": "https://en.wikipedia.org/wiki/A_New_Earth"
+  },
+  {
+    "title": "The Celestine Prophecy",
+    "author": "James Redfield",
+    "genre": "Spirituality",
+    "publication_year": 1993,
+    "link": "https://en.wikipedia.org/wiki/The_Celestine_Prophecy"
+  }
+]
+   } 
+ ]
+}

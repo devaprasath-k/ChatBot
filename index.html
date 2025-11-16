@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Recommendation Chatbot</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        /* Your existing CSS styles here */
+        /* Set background image for the body */
+        body {
+            background-image: url('./static/background.jpg'); /* Path to your background image */
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* This style is added for the chatbot conversation area */
+        .chat-container {
+            max-width: 800px; /* Adjust the max-width as needed */
+            margin: 50px auto; /* Increase top and bottom margin to create more space */
+            background-color: #f8f9fa; /* Light gray background */
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            color: #333; /* Text color */
+            overflow: hidden;
+        }
+
+        #chatbox {
+            height: 500px; /* Increased height for the chatbox */
+            overflow-y: scroll;
+            border: 1px solid #ccc;
+            padding: 20px;
+            margin-top: 20px; /* Move the chatbox down */
+            margin-bottom: 20px;
+            background-color: #fff; /* White background for chatbox */
+            border-radius: 10px; /* Rounded corners */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Box shadow for depth */
+        }
+
+        .container input[type="text"] {
+            width: calc(100% - 140px);
+            padding: 15px; /* Adjusted padding for input bar */
+            height: 50px; /* Adjusted height for input bar */
+            border-radius: 25px; /* Rounded input field */
+            border: 1px solid #ccc;
+            margin: 0 auto; /* Center the search bar horizontally */
+            display: block; /* Ensure it's a block element for margin auto to work */
+            box-sizing: border-box;
+            transition: border-color 0.3s ease-in-out; /* Smooth transition for border color */
+        }
+
+        .container input[type="text"]:focus {
+            border-color: #d1d1d1; /* Highlight border color on focus */
+        }
+
+        .container button {
+            width: 50px; /* Adjusted width for button */
+            padding: 12px; /* Adjusted padding for button */
+            border-radius: 25px; /* Rounded button */
+            border: none;
+            background-color: #080808; /* Blue button background */
+            color: #fff; /* White text color */
+            cursor: pointer;
+            transition: background-color 0.3s ease-in-out; /* Smooth transition for background color */
+        }
+
+        .container button:hover {
+            background-color: #0a0a0a; /* Darker blue on hover */
+        }
+
+        .clear-input {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            cursor: pointer;
+        }
+
+        h1 {
+            color: #111111;
+            margin: 0; /* Remove default margin from heading */
+            line-height: 50px; /* Adjust line height for vertical alignment */
+            text-align: center;
+            font-size: 30px; /* Adjust font size */
+            font-weight: bold; /* Make font bold */
+            font-style:normal; /* Make font italic */
+            text-transform: uppercase; /* Convert text to uppercase */
+            font-family: 'Playfair Display', serif; /* Set font family */
+        }
+
+        /* Style for user message */
+        .user-message {
+            text-align: left; /* Align user messages to the left */
+            margin: 10px 0;
+            padding: 15px; /* Adjusted padding for user messages */
+            background-color: #edf2f7; /* Light blue background for user messages */
+            border-radius: 10px; /* Rounded corners */
+            clear: both; /* Clear float */
+            max-width: 70%; /* Limit width to prevent long messages from stretching */
+            animation: fadeIn 0.5s ease; /* Fade-in animation */
+        }
+
+        /* Style for bot message */
+        .bot-message {
+            text-align: right; /* Align bot messages to the right */
+            margin: 10px 0;
+            padding: 20px; /* Adjusted padding for bot messages */
+            background-color: #111111; /* Black background for bot messages */
+            color: #fff; /* White text color for bot messages */
+            border-radius: 10px; /* Rounded corners */
+            clear: both; /* Clear float */
+            max-width: 100%; /* Limit width to prevent long messages from stretching */
+            animation: fadeIn 0.5s ease; /* Fade-in animation */
+        }
+
+        .book-link {
+            color: #e6e7e7; /* Set link color to white */
+            text-decoration: none; /* Remove underline */
+            margin-top: 5px; /* Add margin on top */
+            display: inline-block; /* Display as block element */
+        }
+
+        .book-link:hover {
+            text-decoration: underline; /* Underline link on hover */
+        }
+
+        /* Keyframe animation for fading in messages */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        
+
+        /* Add some additional visualizations */
+        .loading {
+            text-align: center;
+            font-size: 20px;
+            color: #666;
+            margin-top: 20px;
+        }
+
+        .fa-spinner {
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+   <!-- Import MenuIcon -->
+
+<div class="container">
+    <h1>Book Chatbot</h1>
+</div>
+
+<!-- Chatbot container -->
+<div class="chat-container">
+    <div id="chatbox"></div>
+    <!-- Input field for user message -->
+    <div class="input-container">
+        <input type="text" id="userInput" placeholder="Type your message here..." onkeydown="if(event.keyCode == 13) sendMessage()">
+        <!-- Clear input button -->
+        <span class="clear-input" onclick="clearInput()">X</span>
+        <!-- Button to send message -->
+        <button type="button" id="send" class="btn btn-warning" onclick="sendMessage()">Send</button>
+    </div>
+    <!-- Loading animation -->
+    <div class="loading" id="loading" style="display: none;">
+        <i class="fas fa-spinner"></i> Loading...
+    </div>
+</div>
+
+<!-- JavaScript code -->
+<script>
+     // JavaScript to fetch and display greeting message
+     fetch('/greet') // Send a GET request to the '/greet' route
+            .then(response => response.text()) // Parse the response as text
+            .then(data => {
+                // Display the greeting message in the chatbox
+                const chatbox = document.getElementById('chatbox');
+                chatbox.innerHTML = data;
+            })
+            .catch(error => console.error('Error:', error));
+    
+    function sendMessage() {
+        var userInput = document.getElementById('userInput').value.trim();
+        if (userInput !== '') {
+            // Show loading animation
+            document.getElementById('loading').style.display = 'block';
+            // Send the user input to the backend
+            sendRequest(userInput);
+            // Display the user input in the chatbox
+            displayUserMessage(userInput);
+            // Clear the input field
+            document.getElementById('userInput').value = '';
+        }
+    }
+
+    function sendRequest(userInput) {
+        // Fetch request to backend
+        fetch('/recommend_book', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ genre: userInput })
+        })
+        .then(response => response.json())
+        .then(data => {
+            // Hide loading animation
+            document.getElementById('loading').style.display = 'none';
+            // Display the response in the chatbox
+            displayBotMessage(data.response);
+        })
+        .catch(error => {
+            console.error('Error:', error);
+        });
+    }
+
+    function displayUserMessage(message) {
+        var chatbox = document.getElementById('chatbox');
+        var userMessage = document.createElement('div');
+        userMessage.textContent = message;
+        userMessage.classList.add('user-message');
+        chatbox.appendChild(userMessage);
+        chatbox.scrollTop = chatbox.scrollHeight; // Scroll to bottom
+    }
+
+    function displayBotMessage(books) {
+        var chatbox = document.getElementById('chatbox');
+        books.forEach(book => {
+            var botMessage = document.createElement('div');
+            botMessage.classList.add('bot-message');
+            botMessage.innerHTML = `
+                <p>Title: <a href="${book.link}" class="book-link" target="_blank">${book.title}</a></p>
+                <p>Author: ${book.author}</p>
+                <p>Pages: ${book.pages}</p>
+                <p>Year: ${book.year}</p>
+                <p>Genre: ${book.genre}</p>
+            `;
+            chatbox.appendChild(botMessage);
+        });
+        chatbox.scrollTop = chatbox.scrollHeight; // Scroll to bottom
+    }
+
+    function clearInput() {
+        document.getElementById('userInput').value = '';
+    }
+</script>
+
+</body>
+</html>
